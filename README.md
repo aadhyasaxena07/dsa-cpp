@@ -1,2 +1,3 @@
 # dsa-cpp
-Data Structures &amp; Algorithms practice in C++
+
+Data Structures & Algorithms in C++

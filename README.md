@@ -1,2 +1,2 @@
 # dsa-cpp
-Data Structures &amp; Algorithms practice in C++ - TakeUForward sheet
+Data Structures &amp; Algorithms practice in C++
